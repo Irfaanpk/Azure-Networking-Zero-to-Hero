@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./assets/azure-networking-banner.jpeg" alt="Azure Networking Zero to Hero Banner" width="100%"/>
+<img src="./assets/networking.png" alt="Azure Networking Zero to Hero Banner" width="100%"/>
 
 # Azure Networking — Zero to Hero
 
