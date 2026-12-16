@@ -67,7 +67,6 @@ A structured, hands-on learning repository for mastering Microsoft Azure Network
 | 16 | [Azure Network Monitoring and Troubleshooting](./Azure%20Network%20Monitoring%20and%20Troubleshooting/README.md) | Network Watcher, Azure Monitor, Log Analytics |
 | 17 | [Advanced Azure Networking](./Advanced%20Azure%20Networking/README.md) | AKS, Container Apps, App Service, Terraform |
 | 18 | [Real-World Networking Projects](./Real-World%20Networking%20Projects/README.md) | Enterprise Networking Architectures |
-| 19 | [AZ-700 Certification Preparation](./AZ-700%20Certification%20Preparation/README.md) | Microsoft Learn, Practice Assessments |
 
 ---
 
